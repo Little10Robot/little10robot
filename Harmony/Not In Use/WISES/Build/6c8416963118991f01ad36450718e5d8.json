@@ -1,0 +1,18 @@
+{
+"companyName": "Sanford Harmony",
+"productName": "Game Room",
+"productVersion": "1.8",
+"dataUrl": "cdd6f8c785f7db9d8153282ea0de11da.unityweb",
+"wasmCodeUrl": "9124f3de33e1c70acff1403ecb574153.unityweb",
+"wasmFrameworkUrl": "511981c7c86f48f02aaa746cba147e4b.unityweb",
+"wasmSymbolsUrl": "508a63a238206d188ef9e28fc4df67cd.unityweb",
+"graphicsAPI": ["WebGL 2.0","WebGL 1.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"backgroundUrl": "844b650b0077f7fbd9ce33685397b562.jpg",
+"splashScreenStyle": "Light",
+"backgroundColor": "#FFFFFF",
+"cacheControl": {"default": "must-revalidate"},
+"developmentBuild": false,
+"multithreading": false,
+"unityVersion": "2019.4.25f1"
+}

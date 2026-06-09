@@ -1,0 +1,42 @@
+#open-popup {padding:20px}
+.white-popup {
+  position: relative;
+  background: #FFF;
+  padding: 40px;
+  width: auto;
+  max-width: 200px;
+  margin: 20px auto;
+  text-align: center;
+}
+
+
+.mfp-title {
+  position:absolute;
+  margin-top: 7px;
+  padding-top: 10px;
+  padding-bottom:10px;
+  padding-left: 25px;
+  padding-right: 25px;
+  color: #FFF;
+  background: #00abe6;
+  border-radius: 30px;
+}
+
+
+
+/* .mfp-image-holder .mfp-close,
+.mfp-iframe-holder .mfp-close {
+  color: rgba(0, 0, 0, 0.0);
+  right: 0px;
+  text-align: right;
+  padding-right: 6px;
+  width: 100%;
+  	background-image: url("../images/MoreAppsClose.svg");
+	background-repeat: no-repeat;
+	background-position: top right;
+	background-size: 30px 30px;
+	}
+
+*/
+
+

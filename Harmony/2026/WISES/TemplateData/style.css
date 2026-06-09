@@ -1,0 +1,129 @@
+body {
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+  background: white;
+}
+
+/* Main layout */
+#unity-container {
+  position: fixed;
+  inset: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  gap: 10px;
+}
+
+/* Mobile container */
+#unity-container.unity-mobile {
+  width: 100%;
+  height: 100%;
+}
+
+/* Responsive canvas */
+#unity-canvas {
+  background: #FFFFFF;
+
+  aspect-ratio: 960 / 600;
+
+  width: min(100vw, calc((100vh - 60px) * 1.6));
+  height: auto;
+
+  max-width: 960px;
+  max-height: 600px;
+
+  display: block;
+}
+
+/* Mobile canvas */
+.unity-mobile #unity-canvas {
+  width: 100%;
+  height: 100%;
+}
+
+/* Loading */
+#unity-loading-bar {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: none;
+}
+
+#unity-logo {
+  width: 154px;
+  height: 130px;
+  background: url('nat-logo-light.png') no-repeat center;
+}
+
+#unity-progress-bar-empty {
+  width: 141px;
+  height: 18px;
+  margin-top: 10px;
+  margin-left: 6.5px;
+  background: url('progress-bar-empty-light.png') no-repeat center;
+}
+
+#unity-progress-bar-full {
+  width: 0%;
+  height: 18px;
+  margin-top: 10px;
+  background: url('progress-bar-full-light.png') no-repeat center;
+}
+
+/* Footer now sits BELOW canvas naturally */
+#unity-footer {
+  width: min(960px, 100vw);
+
+  box-sizing: border-box;
+  padding: 0 10px;
+
+  font-family: arial;
+  font-size: 18px;
+  line-height: 38px;
+}
+
+/* Hide footer on mobile */
+.unity-mobile #unity-footer {
+  display: none;
+}
+
+#unity-build-title {
+  float: right;
+  margin-right: 10px;
+}
+
+#unity-fullscreen-button {
+  cursor: pointer;
+  float: right;
+  width: 38px;
+  height: 38px;
+  background: url('fullscreen-button.png') no-repeat center;
+}
+
+#unity-warning {
+  position: absolute;
+  left: 50%;
+  top: 5%;
+  transform: translate(-50%);
+  background: white;
+  padding: 10px;
+  display: none;
+}
+
+#unity-language-links {
+  float: left;
+  padding-top: 10px;
+}
+
+a:link,
+a:visited,
+a:hover,
+a:active {
+  text-decoration: none;
+  all: unset;
+}

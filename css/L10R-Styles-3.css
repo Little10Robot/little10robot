@@ -1,0 +1,1580 @@
+html
+{
+	min-height: 100%;
+	min-width: 385px;
+	-ms-text-size-adjust: none;
+	font-family: adelle, helvetica;
+	font-size: 14px;
+	margin: 0px;
+	padding: 0px;
+	-webkit-text-size-adjust: 100%
+}
+
+
+
+body,div,dl,dt,dd,ul,ol,li,nav,h1,h2,h3,h4,h5,h6,pre,code,form,fieldset,legend,input,button,textarea,p,blockquote,th,td,a
+{
+	margin: 0px;
+	padding: 0px;
+	border-width: 0px;
+	border-style: solid;
+	border-color: transparent;
+	-webkit-transform-origin: left top;
+	-ms-transform-origin: left top;
+	-o-transform-origin: left top;
+	transform-origin: left top;
+	background-repeat: no-repeat;
+}
+	
+#page
+{
+	margin-left: auto;
+	margin-right: auto;
+	background-image: none;
+	background-color: #ffffff;
+	border-color: #000000;
+	z-index: 1;
+}
+
+#head
+{
+	position: relative;
+	background: transparent url("../images/WaveRibbon.svg") repeat-x center top;
+	background-size: 2100px;
+	padding-top:15px;
+	height: 85px;
+	z-index: 3;
+}
+#head .logo
+{
+	display:block;
+	margin-left: auto;
+	margin-right: auto;
+	padding-top:0px;
+	padding-left:5px;
+}
+
+#head #social
+{
+	position: absolute;
+    top: 10px;
+    right: 15px;
+	width: 150px;
+	padding-top:13px;
+	height: 90px;
+}
+#head #social .button
+{
+	display:block;
+	padding-left: 5px;
+	float:right;
+}
+
+/* Smartphones (portrait) ----------- */
+@media only screen and (max-width : 600px) {
+
+#head #social
+{display: none;}
+
+}
+
+
+#products
+{
+position: relative;
+z-index: 1;
+background: #cccccc url("../images/Tile-GreyTriangles.png") left top;
+padding-top:25px;
+padding-bottom:0px;
+}
+#products #apps
+{
+	width:650px;
+	margin-left: auto;
+	margin-right: auto; 
+	padding:0px; 
+	/* background-color: #999999; */
+}
+#products .item, #products .item-B, #products .item-C
+{	
+	padding:3px;
+	float:left;
+	height: 150px;
+	width: 122px;
+}
+#products .title
+{	
+	padding-top:0px;
+	margin-top:-8px;
+	font-size: 14px;
+	line-height: 16px;
+	text-align: center;
+	font-weight: 700;
+	
+}
+#products .item img, #products .item-B img, #products .item-C img
+{	
+	/* 
+filter: drop-shadow(3px 2px 4px #222222);
+	-webkit-filter: drop-shadow(5px 2px 4px #222222 );
+ */
+  	margin-left: auto;
+	margin-right: auto; 
+}
+/* Break Points ----------- */
+@media only screen and (max-width : 680px) {
+	#products #apps { width:520px;}
+	#products .item-B {display:none;}
+}
+@media only screen and (max-width : 550px) {
+	#products #apps { width:350px;}
+	#products .item { padding:3px;}
+	#products .item img { width:114px; height: 114px;}
+	#products .item-C {display:none;}
+	#products .item{ height: 150px; width: 110px;}
+}
+
+
+#products a:link, #products a:visited, #products a:active
+{
+	text-decoration: none;
+	color: #000000;
+}
+#products a:hover
+{
+	color: #000000;
+	text-decoration: none;
+	font-weight: 700;
+}
+
+
+#products #fullcollection
+{	
+	clear:both;
+	width: 380px;
+	height: 290px;
+	
+	margin-left: auto;
+	margin-right: auto;
+	
+	background-image: url("../images/TiltBot.png");
+	background-size: 380px;
+	background-position: left bottom;
+}
+
+#fullcollection .title
+{	
+	color: #ffffff;
+	position:relative;
+	top: 55px;
+	left: 165px;
+	width: 200px;
+	height: 100px;
+	font-size: 21px;
+	text-align: center;
+	transform: rotate(-6deg);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.clear{clear:both}
+
+
+
+
+#awards
+{
+position: relative;
+z-index: 1;
+background: #bf2932 url("../images/Tile-RedLoops.png") left top;
+padding-top:20px;
+padding-bottom:50px;
+}
+#awards .title
+{
+text-align: center;
+color: #ffffff;
+font-size: 25px;
+font-weight: 700;
+}
+
+#awards .apps
+{
+	padding-top:15px;
+	margin-left: auto;
+	margin-right: auto;
+	width:663px;
+	/* background-color: #cccccc; */
+}
+/* Break Points ----------- */
+@media only screen and (max-width : 680px) {
+	#awards .apps {
+	width:515px;
+	}
+	#awards .apps img {
+	width:125px; height:125px;
+	}
+	#awards .apps .tier3{display: none;}
+}
+@media only screen and (max-width : 550px) {
+	#awards .title{font-size: 20px;}
+	#awards .apps {
+	width:370px;
+	}
+	#awards .apps img {
+	width:120px; height:120px;
+	}
+	#awards .apps .tier2{display: none;}
+	#awards .apps .tier3{display: none;}
+}
+
+
+
+
+
+
+#Tennessee
+{
+clear:both;
+position: relative;
+z-index: 1;
+background: #bf2932 url("../images/Tile-RedLoops.png") left top;
+padding-top:20px;
+padding-bottom:50px;
+}
+
+
+
+#Tennessee .TNbot-USA
+{	
+	clear:both;
+
+	height: 255px;
+	
+	margin-left: auto;
+	margin-right: auto;
+
+	margin-bottom: -50px;
+	background-image: url("../images/TiltBot-USA.png");
+	background-size: 375px;
+	background-position: center bottom;
+}
+#Tennessee .TNbot-USA .title
+{
+position: relative;
+
+padding-top:150px;
+padding-left:250px;
+margin:auto;
+color: #ffffff;
+font-size: 18px;
+font-weight: 700;
+
+text-align: center;
+
+}
+
+
+
+
+
+
+
+
+
+
+#services
+{
+	clear:both;
+	z-index: 1;
+	background: #bf2932 url("../images/GuessWho-Blue.gif") center center;
+	background-repeat: repeat;
+    overflow: hidden; 
+    
+    
+}
+
+#services .featureproject
+{
+	background-color: #5b99cd;
+	border-radius: 16px;
+	width: 75%;
+	margin-left: auto;
+	margin-right: auto;
+	margin-top: 50px;
+	margin-bottom: 50px;
+	padding: 25px;
+	color: #ffffff;
+	box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.5), 0 6px 20px 0 rgba(0, 0, 0, 0.7);
+}
+
+#services  a:link, #services  a:hover, #services  a:visited, #services  a:active
+{
+	color: #ffffff;
+	text-decoration: none;
+	font-weight: bold;
+}
+#services .learnmore{
+	padding-top:10px;
+	padding-left: 20px;
+	background: transparent url("../images/PlusIcon.svg");
+	background-repeat: no-repeat;
+	background-size: 15px 15px;
+	background-position: 0px 12px;
+}
+
+#services .title
+{
+	color: #ffffff;
+	font-size: 25px;
+	font-weight: 700;
+}
+#services .creativeservices
+{
+color: #ffffff;
+}
+
+#services .partnerlogo
+{	
+	float:left;
+	height: 100px;
+	padding-right: 0px;
+	padding-top: 0px;
+
+}
+#services .center
+{	
+	margin-left: auto;
+	margin-right: auto;
+	width: 550px;
+}
+/* Break Points ----------- */
+@media only screen and (max-width : 700px) {
+	#services .center {	
+	width: 525px;}
+}
+@media only screen and (max-width : 600px) {
+	#services .center {	
+	width: 400px;}
+}
+@media only screen and (max-width : 500px) {
+	#services .center {	
+	width: 300px;}
+}
+
+
+
+
+
+
+
+
+
+
+#services-examples{
+	clear:both;
+	position: relative;
+	z-index: 1;
+	padding-top:30px;
+	padding-bottom:50px;
+	background: #999999 url("../images/Tile-GreyLoops.png") left top;
+	font-size: 15px;
+	margin-bottom: 0px;
+	margin-top: -20px;
+}
+
+
+
+#services-intro {
+	width:75%;
+	margin:auto;
+	font-size: 20px;
+	font-weight: regular;
+	color:#ffffff;
+	padding:15px;
+	max-width: 1000px;
+}
+
+
+
+
+.services-thumb {
+ width: 40%;
+ float: left;
+}
+
+.services-thumb img {
+
+	margin: auto;
+}
+
+.services-title {
+	width: 50%;
+	float: right;
+	font-size: 20px;
+	font-weight: bold;
+	color:#ffffff;
+	padding-top:10px;
+	
+
+	border-radius: 8px;
+	padding: 15px;
+}
+
+.services-description {
+	font-size: 14px;
+	padding-top:10px;
+	font-weight: normal;
+	color:#ffffff;
+}
+
+.services-link {
+	margin-top:5px;
+	margin-bottom:0px;
+	font-size: 14px;
+	font-weight: normal;
+	
+	padding-top:10px;
+	padding-left: 20px;
+	background: transparent url("../images/PlusIcon-Reverse.svg");
+	background-repeat: no-repeat;
+	background-size: 15px 15px;
+	background-position: 0px 12px;
+	color:#ffffff;
+}
+.services-type {
+
+	font-size: 14px;
+	font-weight: normal;
+	color:#ffffff;
+	text-shadow: #000000 5px 0 10px;
+	padding-left:15px;
+}
+.services-title a:link, .services-title a:visited, .services-title a:active
+{
+	text-decoration: none;
+	color: #ffffff;
+}
+.services-title a:hover
+{
+	color: #ffffff;
+	text-decoration: none;
+	font-weight: 700;
+}
+
+
+
+.services-buddies{
+	width:80%;
+	margin: auto;
+	margin-bottom: 25px;
+	padding: 0px;
+	color: #ffffff;
+	box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.5), 0 6px 20px 0 rgba(0, 0, 0, 0.7);
+	
+	
+	background: #333333 url("../images/") no-repeat center top;
+	background-size: cover;
+	border-radius: 16px;
+	padding:20px;
+	max-width: 1000px;
+}
+
+.services-akc{
+	width:80%;
+	margin: auto;
+	margin-bottom: 25px;
+	padding: 0px;
+	color: #ffffff;
+	box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.5), 0 6px 20px 0 rgba(0, 0, 0, 0.7);
+	
+	
+	background: #333333 url("../images/") no-repeat center top;
+	background-size: cover;
+	border-radius: 16px;
+	padding:20px;
+	max-width: 1000px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#privacy
+{
+position: relative;
+margin-top:-28px;
+z-index: 1;
+background: #cccccc url("../images/Tile-GreyTriangles.png") left top;
+padding-top:40px;
+padding-bottom:50px;
+
+}
+
+#privacy .body
+{
+width:75%;
+margin:auto;
+}
+
+#privacy h3
+{
+padding-top:5px;
+}
+
+#privacy p
+{
+	padding-top:15px;
+}
+
+#privacy a:link, #privacy a:hover, #privacy a:visited, #privacy a:active
+{
+	color: #bf2932;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+#instagram
+{
+	clear:both;
+	z-index: 1;
+	background: #bf2932 url("../images/Tile-BrownLoops.png") left top;
+	position: relative;
+	padding-left:20px;
+	padding-right:20px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    overflow: hidden;  
+}
+#instagram .title
+{
+padding-bottom:5px;
+text-align: center;
+color: #ffffff;
+font-size: 25px;
+font-weight: 700;
+}
+
+#instagram #postWrap
+{
+    width:90%;
+    margin-left: auto;
+	margin-right: auto; 
+}
+
+#instagram .post
+{
+width: 30%;
+float:left;
+}
+#instagram .postNext
+{
+width: 30%;
+float:left;
+padding-left: 15px;
+}
+
+
+
+#feature
+{
+position: relative;
+z-index: 1;
+margin-top:-28px;
+height: 350px;
+background: #acdff8 url("../images/Head-GoodnessShapesShuffle.gif") no-repeat center top;
+background-size: cover;
+}
+#feature .logo
+{
+	display:block;
+
+	height: 80%;
+	width: auto;
+    padding-top:50px;
+    margin-left: auto;
+	margin-right: auto; 
+	z-index: 10;  
+	overflow:hidden; 
+}
+
+#feature #sun
+{
+position: absolute;
+top: -10px;
+  right: 0;
+width:300px;
+height: 300px;
+z-index: 1;
+}
+#feature #moon
+{
+position: absolute;
+top: -10px;
+  left: 0;
+width:300px;
+height: 300px;
+z-index: 1;
+}
+
+
+
+
+/* Break Points ----------- */
+@media only screen and (max-width : 800px) {
+	#feature #sun { width:250px; height: 250px; }
+	#feature #moon { width:250px; height: 250px; }
+	#feature .logo { padding-top:45px; }
+	
+}
+@media only screen and (max-width : 700px) {
+	#feature #sun { width:200px; height: 200px; }
+	#feature #moon { width:200px; height: 200px; }
+	#feature .logo { height: 75%; padding-top:45px; }
+	
+}
+@media only screen and (max-width : 600px) {
+	#feature #sun { width:150px; height: 150px; }
+	#feature #moon { width:150px; height: 150px; }
+	#feature .logo { height: 70%; padding-top:45px; }
+}
+
+
+
+#featurebar-home
+{
+position: relative;
+z-index: 1;
+height: 90px;
+background: #bf2932 url("../images/Tile-RedLoops.png") left top;
+padding-top:15px;
+}
+#featurebar-home .app{
+	width:380px;
+	margin-left: auto;
+	margin-right: auto;
+}
+#featurebar-home .icon{
+	float:left;
+	width:75px;
+	padding-right:13px;
+}
+#featurebar-home .message{
+	float:left;
+	color:#ffffff;
+	width:280px;
+	padding-top:5px;
+}
+#featurebar-home .headline{
+	color:#ffffff;
+	font-size: 18px;
+	font-weight: 700;
+}
+#featurebar-home .headline2{
+	margin-bottom: 5px;
+}
+
+#featurebar-home  a:link, #featurebar-home  a:hover, #featurebar-home  a:visited, #featurebar-home  a:active
+{
+	color: #ffffff;
+	text-decoration: none;
+	font-weight: bold;
+}
+#featurebar-home .learnmore{
+	padding-left: 20px;
+	background: transparent url("../images/PlusIcon.svg");
+	background-repeat: no-repeat;
+	background-size: 15px 15px;
+	background-position: 0px 2px;
+}
+
+
+#featurebar-home img
+{
+	display:block;
+	width:auto;
+    height: 80;
+    padding-top:0px;
+    margin-left: auto;
+	margin-right: auto; 
+	z-index: 2;   
+}
+
+
+#feature-services
+{
+position: relative;
+z-index: 2;
+margin-top:-28px;
+height: 250px;
+background: #acdff8 url("../images/GuessWho.png") no-repeat center top; */
+background: #ffffff;
+background-size: cover;
+box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.5), 0 6px 20px 0 rgba(0, 0, 0, 0.7);
+}
+
+
+
+#feature-services img
+{
+	display:block;
+
+	height: 40%;
+	width: auto;
+    padding-top:75px;
+    margin-left: auto;
+	margin-right: auto; 
+	z-index: 2;  
+	overflow:hidden; 
+}
+
+
+
+
+
+
+#team
+{
+position: relative;
+z-index: 1;
+margin-top:-28px;
+background: #acdff8 url("../images/TALU-Sketch2.jpg") no-repeat center top;
+
+background-size: cover;
+padding-bottom: 0px;
+}
+
+#team .title
+{
+	margin-left: auto;
+	margin-right: auto;
+	padding-bottom: 70px;
+	padding-top: 70px;
+	width: 85%;
+	color: #ffffff;
+	text-align: center;
+	
+}
+
+#team .bumper
+{
+	margin-left: auto;
+	margin-right: auto;
+	padding-bottom: 70px;
+	width: 1130px;
+	color: #ffffff;
+}
+/* Break Points ----------- */
+@media only screen and (max-width : 1140px) {
+	#team .bumper { width:752px;}
+}
+@media only screen and (max-width : 762px) {
+	#team .bumper { width:375px;}
+}
+
+
+
+
+
+#team .title
+{
+	color: #ffffff;
+	font-size: 25px;
+	font-weight: 700;
+	padding-bottom: 30px;
+}
+
+#team .people
+{
+	float: left;
+	background-color: rgba(91, 153, 205, 0.85);
+	border-radius: 16px;
+	width: 300px;
+	height: 250px;
+	margin-bottom: 25px;
+	margin-left: 13px;
+	margin-right: 13px;
+	padding: 25px;
+	color: #ffffff;
+	box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.5), 0 6px 20px 0 rgba(0, 0, 0, 0.7);
+}
+
+#team .name
+{
+	color: #ffffff;
+	font-size: 20px;
+	font-weight: 700;
+	padding-top:30px;
+}
+
+#team .rank
+{
+	color: #ffffff;
+	font-size: 15px;
+	font-weight: 300;
+}
+
+
+#team .pic
+{
+	background-color: #000000;
+	width: 100px;
+	height:250px;
+	float:left;
+	margin-right: 10px;
+	border-radius: 10px;
+}
+
+#team a:link, #foot a:hover, #foot a:visited, #foot a:active
+{
+	color: #ffffff;
+	text-decoration: none;
+	font-size: 15px;
+	line-height: 30px;
+
+}
+
+#team .thanks
+{
+	float: left;
+	background-color: rgba(255, 255, 255, 0.8);
+	border-radius: 16px;
+	width: 300px;
+	height: 210px;
+
+	margin-bottom: 25px;
+	margin-right: 13px;
+	margin-left: 13px;
+	padding: 25px;
+	color: #ffffff;
+	box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.5), 0 6px 20px 0 rgba(0, 0, 0, 0.7);
+}
+
+#team .thanks .message
+{
+	color: #990000;
+	font-size: 15px;
+	line-height: 20px;
+	font-weight: bold;
+	text-align: center;
+	padding-top:10px;
+}
+
+
+#team .contact
+{
+	float: left;
+	width: 300px;
+
+	margin-bottom: 25px;
+	margin-right: 25px;
+	padding: 25px;
+	color: #ffffff;
+}
+
+#team .contact .message
+{
+	color: #ffffff;
+	font-size: 15px;
+	line-height: 20px;
+	font-weight: bold;
+	text-align: center;
+	padding-top:10px;
+}
+
+#team .contact .phone
+{
+	color: #ffffff;
+	font-size: 22px;
+	line-height: 25px;
+	font-weight: normal;
+	text-align: center;
+	padding-bottom:25px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+#featurebar-red
+{
+position: relative;
+z-index: 1;
+
+background: #bf2932 url("../images/Tile-RedLoops.png") left top;
+padding-top:15px;
+}
+#featurebar-red .app{
+	width:470px;
+	margin-left: auto;
+	margin-right: auto;
+}
+#featurebar-red .icon{
+	float:left;
+	width:100px;
+	padding-right:10px;
+}
+#featurebar-red .message{
+	float:left;
+	color:#ffffff;
+	padding-top:8px;
+}
+#featurebar-red .headline{
+	color:#ffffff;
+	font-size: 18px;
+	font-weight: 700;
+}
+
+
+
+#featurebar-red  a:link, #featurebar-red  a:hover, #featurebar-red  a:visited, #featurebar-red  a:active
+{
+	color: #ffffff;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+#featurebar-red img
+{
+	padding-top:8px;
+}
+/* Break Points ----------- */
+@media only screen and (max-width : 680px) {
+	#feature{height: 300px;}
+}
+@media only screen and (max-width : 550px) {
+	#feature{height: 250px;}
+}
+
+
+
+
+
+
+
+
+#ourapps
+{
+z-index: 1;
+position: relative;
+margin-top:-28px;
+background: #bf2932 url("../images/Tile-RedLoops.png") left top;
+padding-top:50px;
+padding-bottom:30px;
+}
+
+#ourapps #apps .intro
+{
+	color:#ffffff;
+	font-size: 20px;
+	font-weight: 700;
+	width:85%;
+	text-align: center;
+	padding-bottom: 30px;
+	margin: auto;
+}
+
+
+#ourapps #apps
+{
+	width:1525px;
+	margin-left: auto;
+	margin-right: auto; 
+	padding:0px;	
+}
+/* Break Points ----------- */
+@media only screen and (max-width : 1530px) {
+	#ourapps #apps{width: 1140px;}
+}
+@media only screen and (max-width : 1145px) {
+	#ourapps #apps{width: 760px;}
+}
+@media only screen and (max-width : 765px) {
+	#ourapps #apps{width: 85%;}
+}
+
+
+
+
+#ourapps .item
+{	
+	position: relative;
+	float:left;
+	background-color: #acdff8;
+	border-radius: 16px;
+	width: 350px; height:200px;
+	margin-left: 15px;
+	margin-right: 15px;
+	margin-top: 0px;
+	margin-bottom: 30px;
+	padding: 0px;
+	color: #000000;
+	box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.4), 0 6px 15px 0 rgba(0, 0, 0, 0.6);
+}
+
+#ourapps .item-alphatot
+{	
+	background: #acdff8 url("../images/AppBack-AlphaTots.png") no-repeat center top;
+	background-size: cover;
+	width: 100%; height: 100%; border-radius: 16px;
+}
+#ourapps .item-yodelohVR
+{	
+	background: #acdff8 url("../images/YodelOhCover.png") no-repeat center top;
+	background-size: cover;
+	width: 100%; height: 100%; border-radius: 16px;
+}
+#ourapps .item-goodnessshapes
+{	
+	background: #acdff8 url("../images/AppBack-GoodnessShapes.png") no-repeat center top;
+	background-size: cover;
+	width: 100%; height: 100%; border-radius: 16px;
+}
+#ourapps .item-taluspace
+{	
+	background: #acdff8 url("../images/AppBack-TALUSpace.png") no-repeat center top;
+	background-size: cover;
+	width: 100%; height: 100%; border-radius: 16px;
+}
+#ourapps .item-talutown
+{	
+	background: #acdff8 url("../images/AppBack-TALUTown.png") no-repeat center top;
+	background-size: cover;
+	width: 100%; height: 100%; border-radius: 16px;
+}
+
+#ourapps .item-goodnessshapesshuffle
+{	
+	background: #acdff8 url("../images/AppBack-goodnessshapesshuffle.png") no-repeat center top;
+	background-size: cover;
+	width: 100%; height: 100%; border-radius: 16px;
+}
+
+
+#ourapps .item-operationmath
+{	
+	background: #acdff8 url("../images/AppBack-OperationMath.png") no-repeat center top;
+	background-size: cover;
+	width: 100%; height: 100%; border-radius: 16px;
+}
+#ourapps .item-geographydrive
+{	
+	background: #acdff8 url("../images/AppBack-GeographyDrive.png") no-repeat center top;
+	background-size: cover;
+	width: 100%; height: 100%; border-radius: 16px;
+}
+
+#ourapps .item-calcugators
+{	
+	background: #acdff8 url("../images/AppBack-Calcugators.png") no-repeat center top;
+	background-size: cover;
+	width: 100%; height: 100%; border-radius: 16px;
+}
+#ourapps .item-gappyreads
+{	
+	background: #acdff8 url("../images/AppBack-GappyLearnstoRead.png") no-repeat center top;
+	background-size: cover;
+	width: 100%; height: 100%; border-radius: 16px;
+}
+#ourapps .item-mathmountain
+{	
+	background: #acdff8 url("../images/AppBack-MathMountain.png") no-repeat center top;
+	background-size: cover;
+	width: 100%; height: 100%; border-radius: 16px;
+}
+#ourapps .item-yodelOhvr
+{	
+	background: #acdff8 url("../images/AppBack-YodelOhVR.png") no-repeat center top;
+	background-size: cover;
+	width: 100%; height: 100%; border-radius: 16px;
+}
+#ourapps .item-swapsiesjobs
+{	
+	background: #acdff8 url("../images/AppBack-SwapsiesJobs.png") no-repeat center top;
+	background-size: cover;
+	width: 100%; height: 100%; border-radius: 16px;
+}
+#ourapps .item-swapsiessports
+{	
+	background: #acdff8 url("../images/AppBack-SwapsiesSports.png") no-repeat center top;
+	background-size: cover;
+	width: 100%; height: 100%; border-radius: 16px;
+}
+#ourapps .item-pixelparker
+{	
+	background: #acdff8 url("../images/AppBack-PixelandParker.png") no-repeat center top;
+	background-size: cover;
+	width: 100%; height: 100%; border-radius: 16px;
+}
+#ourapps .item-billycoin
+{	
+	background: #acdff8 url("../images/AppBack-BillysCoin.png") no-repeat center top;
+	background-size: cover;
+	width: 100%; height: 100%; border-radius: 16px;
+}
+#ourapps .item-winkythink
+{	
+	background: #acdff8 url("../images/AppBack-WinkyThink.png") no-repeat center top;
+	background-size: cover;
+	width: 100%; height: 100%; border-radius: 16px;
+}
+
+
+
+#ourapps a:link, #ourapps a:hover, #ourapps a:visited, #ourapps a:active
+{
+	color: #000000;
+	text-decoration: none;
+	font-weight: regular;
+}
+
+#ourapps .logo img
+{	
+	height: 120px;
+	margin: auto;
+	padding-top: 5%;
+
+}
+
+@media only screen and (max-width : 765px) {
+	#ourapps .item{width: 100%; height:230px;
+	margin-bottom: 15px;
+	margin-left: 0px;
+	margin-right: 0px;
+	}
+	#ourapps .logo img {	
+	margin: auto;
+	padding-top: 5%;
+	height: 140px;
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
+#ourapps .button
+{
+width: 110px;
+height: 25px;
+background-color: #ffffff;
+position:absolute;
+bottom: 15px;
+right: 25px;
+border-radius: 16px;
+padding-left:8px;
+padding-top:5px;
+box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.2), 0 6px 6px 0 rgba(0, 0, 0, 0.2);
+}
+
+
+#ourapps .keywords
+{
+width: 160px;
+height: 25px;
+background-color: #ffffff;
+position:absolute;
+bottom: 15px;
+left: 25px;
+border-radius: 16px;
+padding-left:8px;
+padding-right:8px;
+padding-top:5px;
+text-align: center;
+color:#000000;
+box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.2), 0 6px 6px 0 rgba(0, 0, 0, 0.2);
+}
+
+
+#ourapps .learnmore
+{	
+	
+	padding-left: 20px;
+	background: transparent url("../images/PlusIcon.svg");
+	background-repeat: no-repeat;
+	background-size: 15px 15px;
+	background-position: 0px 2px;
+}
+#ourapps .item .icon
+{	
+	float:left;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+#mailinglist .robot {
+	display:block;
+ margin: auto;
+	width:200px;
+}
+
+
+
+
+#mailinglist
+{
+	position: relative;
+	z-index: 1;
+	background: #cccccc url("../images/Tile-GreyTriangles.png") left top;
+	padding-top:20px;
+	padding-bottom:20px;
+
+}
+
+#mailinglist .intro
+{
+	display:block;
+	width: 350px;
+	margin-left: auto;
+	margin-right: auto;
+	padding-left:0px;
+	padding-left:0px;
+	padding-bottom:10px;
+}
+
+#mailinglist .title
+{
+	color: #000000;
+	font-size: 25px;
+	font-weight: 700;
+	text-align: center;
+}
+
+#mailinglist .message
+{
+
+	text-align: center;
+}
+
+#mailinglist .intro img
+{
+padding-left:30px;
+
+}
+
+
+
+#mailchimp{
+	position: relative;
+	width: 350px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+#mailchimp input[type=email] {
+    padding: 12px 20px;
+	margin-top: 5px;
+	margin-bottom: 5px;
+    box-sizing: border-box;
+    border-radius: 25px;
+    font-size: 14px;
+    width: 300px;
+    float: left;
+}
+
+#mailchimp .submit {
+ 	position:absolute;
+ 	right:0px; top:0px;
+  	margin-top: 5px;
+	margin-bottom: 5px;
+	margin-left:8px;
+}
+
+#mailchimp input[type=button], input[type=submit], input[type=reset] {
+    background-color: #000000;
+    border: none;
+    font-size: 14px;
+    text-decoration: none;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+#mce-error-response{
+	clear:both;
+	color:#990000;
+	font-weight: 700;
+}
+
+#mce-success-response{
+	clear:both;
+	color:#006600;
+	font-weight: 700;
+}
+
+#mailchimp .mce_inline_error{
+	clear:both;
+	color:#990000;
+	font-weight: 700;
+	margin:0px;
+	padding:0px;
+}
+
+#mailchimp a:link, #mc_embed_signup a:hover, #mc_embed_signup a:visited, #mc_embed_signup a:active
+{
+	color: #000000;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+textarea:focus, input:focus{
+    outline: none;
+}
+
+
+
+
+#foot
+{
+	position: relative;
+	background-color: #ffffff;
+	width: 100%;
+	padding-top:0px;
+	padding-bottom: 20px;
+}
+#foot #arch
+{
+	z-index: 3;
+	position: relative;
+	margin-top: -23px;
+	background: transparent url("../images/arch.svg") no-repeat center top;
+	background-size: 320px 75px;
+	margin-left: auto;
+    margin-right: auto;
+    width:320px;
+    height:100px;
+    padding-top:20px;
+}
+
+#foot #footnav
+{
+	margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    padding-bottom: 25px;
+}
+
+#foot #social 
+{
+	width:160px;
+	margin-left: auto;
+    margin-right: auto;
+}
+#foot #social .button
+{
+	display:block;
+	padding-right:5px;
+	float:left;
+
+}
+
+#foot h3
+{
+	text-align: center;
+	font-size: 16px;
+	padding-bottom: 8px;
+	font-weight: 700;
+}
+#foot #arch .logo
+{
+	z-index: 2;
+	display: block;
+	margin-left: auto;
+    margin-right: auto;
+    padding-top:18px;
+}
+#foot .copyright
+{
+	clear:both;
+	text-align: center;
+    padding-top:18px;
+    font-size: 11px;
+}
+
+#foot a:link, #foot a:hover, #foot a:visited, #foot a:active
+{
+	color: #bf2932;
+	text-decoration: none;
+	font-weight: bold;
+	font-size: 16px;
+	line-height: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* Popup container - can be anything you want */
+.popup {
+  position: fixed;
+  top: 20px;
+  right:25px;
+  display: inline-block;
+  cursor: pointer;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  z-index: 9;
+}
+
+/* The actual popup */
+.popup .popuptext {
+  visibility: hidden;
+  width: 270px;
+  height: 300px;
+  background-color: #BE1E2D;
+  color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.5), 0 6px 20px 0 rgba(0, 0, 0, 0.7);
+  padding: 8px 0;
+  position: absolute;
+  top: 0px;
+  right: 0px;  
+  z-index: 10;
+  margin-left: 80px;
+}
+
+.popuptext .navclose
+{
+	position: absolute;
+	top: 5px;
+	right: 5px; 
+}
+
+
+.popuptext a:link, .popuptext a:visited, .popuptext a:active
+{
+	text-decoration: none;
+	font-size: 18px;
+	color: #ffffff;
+}
+.popuptext a:hover
+{
+	color: #ffffff;
+	text-decoration: none;
+	font-weight: 700;
+}
+
+.popuptext ul
+{
+	list-style-type: none;
+  	margin-left: 25px;
+  	margin-top: 15px;
+  	width: 120px;
+}
+
+.popuptext ul li {
+text-align: center;
+  padding-bottom: 15px;
+  padding-top: 15px;
+  border-style: solid;
+  border-width: 0px 0px 2px 0px;
+  border-color: #fff;
+}
+  
+.popuptext ul li:last-child {
+  border-width: 0px 0px 0px 0px;
+}
+.popuptext .bot {
+  position: absolute;
+	bottom: 10px; 
+	right: 10px; 
+}
+  
+
+
+/* Toggle this class - hide and show the popup */
+.popup .show {
+  visibility: visible;
+  -webkit-animation: fadeIn 1s;
+  animation: fadeIn 1s;
+}
+
+/* Add animation (fade in the popup) */
+@-webkit-keyframes fadeIn {
+  from {opacity: 0;} 
+  to {opacity: 1;}
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity:1 ;}
+}
+
+
+
+
+
+
+
+
